@@ -11,7 +11,4 @@ public class World {
         int y = position.getY();
         return x >= 0 && x < width && y >= 0 && y < height;
     }
-
-
-    
 }
