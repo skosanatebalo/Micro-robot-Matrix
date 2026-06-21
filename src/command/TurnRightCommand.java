@@ -1,3 +1,6 @@
+package command;
+
+import model.Tank;
 public class TurnRightCommand implements Command{
     private Tank tank;
 

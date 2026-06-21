@@ -1,3 +1,4 @@
+package model;
 public class World {
     private final int width;
     private final int height;
